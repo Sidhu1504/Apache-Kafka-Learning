@@ -2,7 +2,7 @@ y 1: Apache Kafka — The Basics
 
 *Sidhant Bote | My Learning Notes*
 
-> 📄 **Visual Guide:** Looking for the diagram walkthrough? View or download [`kafka Basics.pdf`](./kafka Basics.pdf) in this folder.
+> 📄 **Visual Guide:** Looking for the diagram walkthrough? View or download [`kafka Basics.pdf`](./kafka%20Basics.pdf) in this folder.
 
 ---
 
@@ -34,7 +34,7 @@ Kafka was created at LinkedIn, open-sourced in 2011, and became a top-level Apac
 
 Producers write to Kafka and consumers read from it, so 9 connections become $3 + 3 = 6$. The order service publishes once and moves on. A consumer that was offline can catch up later, as long as the events are still within retention.
 
----
+-l Guide:** Looking for the diagram walkthrough? View or download [`kafka Basics.pdf`](./kafka%20Basics.pdf) in this folder.--
 
 ## The Building Blocks
 
