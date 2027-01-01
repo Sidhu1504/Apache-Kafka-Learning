@@ -2,7 +2,7 @@ y 1: Apache Kafka — The Basics
 
 *Sidhant Bote | My Learning Notes*
 
-> 📄 **Visual Guide:** Looking for the diagram walkthrough? View or download [`kafka-day1-concepts.pdf`](./kafka-day1-concepts.pdf) in this folder.
+> 📄 **Visual Guide:** Looking for the diagram walkthrough? View or download [`kafka-day1-concepts.pdf`](./kafka Basics.pdf) in this folder.
 
 ---
 
