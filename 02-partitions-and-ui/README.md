@@ -1,6 +1,6 @@
-y 3 (Practical 2): Partitions, Message Keys, Consumer Groups & Kafka UI
+## Hands-on lab running on the single-node **Apache Kafka 4.4.0 (KRaft)** EC2 instance from Day 2.
 
-### Hands-on lab running on the single-node **Apache Kafka 4.4.0 (KRaft)** EC2 instance from Day 2.
+---
 
 **What this lab proves:**
 1. How a topic splits messages across multiple partitions.
